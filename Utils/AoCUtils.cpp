@@ -163,4 +163,11 @@ namespace AoCUtils {
 
         parsedInput[yIndex][xIndex] = value;
     }
+    InputFile getFileInput (std::string fileName) {
+        size_t last_slash = fileName.find_last_of('/');
+        std::string day_name = fileName.substr(last_slash + 1);
+        AoCUtils::InputFile challengeInput = AoCUtils::InputFile("Challenges/" + day_name + "/input.txt");
+        return challengeInput;
+    }
 }
+

@@ -93,6 +93,9 @@ namespace AoCUtils
             void setGridValue(int xIndex, int yIndex, char value);
             int getGridValue(int xIndex, int yIndex, int multiplier);
     };
+
+    // Function that returns a basic InputFile object, based on the ./aoc cli tool's format
+    InputFile getFileInput (std::string fileName);
 } // namespace AoCUtils
 
 
